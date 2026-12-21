@@ -1,0 +1,16 @@
+---
+title: "Thank you Jonathan Larson"
+date: 2025-12-01T15:09:44-03:00
+slug: "thank-you-jonathan-larson"
+image: "imagen-1.jpg"
+---
+
+La última semana había sido difícil para Jon. Una intoxicación estomacal y unos dolores de pecho lo mantuvieron distante de los ensayos finales. Los doctores lo atribuían a una mezcla de cansancio, estrés y ansiedad y no dejaban de tener razón, los días previos al estreno de una obra siempre son intensos. Pero eso no importaba porque dentro de unas horas se presentaría la obra por la que había luchado por casi siete años. Siete largos años en los que abrazando su sueño buscó un trabajo que le dejara el tiempo suficiente para poder escribir y componer y terminó siendo mesero en un restorán de esos 24/7 habituales de las películas. No importaba tener un trabajo miserable si podía avanzar un par de escenas, no importaba pasar frío en el departamento al no poder pagar la calefacción si eso significaba poder pasar el mes. Ahora nada de eso importaba, mañana todos sus esfuerzos serían recompensados.
+
+Ya era el momento de descansar, el día había sido intenso pero gratificante. El último ensayo, con los actores por fin utilizando el vestuario de sus personajes, había sido glorioso. Al menos así lo expresó el periodista que no dudó quedarse hasta medianoche para decírselo. Esto será algo grande, vaticinó. Esas palabras alegraron a Jon. Para él era importante que esta obra funcionará porque en ella había volcado sus vivencias y las de sus amigos, el quería que estas canciones le contaran al mundo como sus seres queridos estaban siendo diezmados por lo que algunos desatinados tildaban de cancer gay, quería que sintieran la desazón del artista que lucha por mantener su integridad. Tenía que ser un éxito, por sus amigos, por el arte, por él.
+
+Ya quedaban pocas horas para descansar. Lo único que lo alejaba del sueño eran sus ganas de tomar un té, así que partió a la cocina a prepararse uno. Mientras esperaba que hirviese el agua comenzó a soñar con todas las cosas que podrían ocurrir a partir de mañana. Las previews serán un éxito y rápidamente la obra llegará a Broadway. Ahí vio como la gente se agolpa a la afueras del teatro intentando conseguir un entrada que cada día es más esquiva. Pudo ver cómo los actores son portadas en Newsweek, Time, y los invitan a todos los programas de televisión. Fue testigo de cómo esa obra que hablaba sobre sus amigos moribundos arrasa en los Premios Tony ganando el premio a mejor musical. Vio como las funciones continúan uno, dos, doce años y en cada una de ellas alguien gritaba "Gracias Jonathan Larson". Pero en todo pudo ver, en todo lo que apareció frente a sus ojos, él nunca estuvo ahí.
+
+Jon fue encontrado muerto en su departamento por un amigo a las tres de la mañana. Rent se convirtió en el musical más importante de la década y el nombre de Jonathan Larson sigue resonando hasta hoy.
+
+(Este texto lo escribí hace varios años y lo había posteado algo más breve en Instagram. Me acordé de este durante una conversación en un [**podcast**](<https://www.youtube.com/watch?v=WRbjElgtNGw&t=2457s>) al que me invitaron durante la semana del [**Festival BioBioCine 2025**](<https://www.festivalbiobiocine.cl>). Como no estaba en otra parte lo vuelco aquí para el recuerdo)
