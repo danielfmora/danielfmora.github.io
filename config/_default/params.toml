@@ -20,7 +20,7 @@ SortBy              = "default"
 [sidebar]
     emoji    = ""
     subtitle = "Textos, lecturas y otras divagaciones."
-    avatar   = "img/avatar.png"
+    avatar   = "img/avatar.jpg"
 
 [article]
     headingAnchor = false
