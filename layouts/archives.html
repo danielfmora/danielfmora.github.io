@@ -1,0 +1,47 @@
+{{ define "main" }}
+<style>
+.arch { background: var(--card-background); border-radius: var(--card-border-radius); box-shadow: var(--shadow-l1); padding: var(--card-padding); }
+.arch h1 { margin: 0; font-size: 2.2rem; font-weight: 700; color: var(--card-text-color-main); }
+.arch-sum { margin: 8px 0 28px; font-size: 1.4rem; color: var(--card-text-color-tertiary); }
+.arch-year { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 16px; border-top: 1px solid var(--card-separator-color); padding: 20px 0; }
+.arch-year:last-child { padding-bottom: 0; }
+.arch-year h2 { margin: 0; align-self: start; position: sticky; top: 20px; font-size: 1.8rem; font-weight: 700; line-height: 1.5; color: var(--card-text-color-main); }
+.arch-year ul { list-style: none; margin: 0; padding: 0; }
+.arch-year li + li { border-top: 1px solid var(--card-separator-color); }
+.arch-year a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; }
+.arch-year li:first-child a { padding-top: 0; }
+.arch-year li:last-child a { padding-bottom: 0; }
+.arch-title { font-size: 1.7rem; font-weight: 600; line-height: 1.4; color: var(--card-text-color-main); transition: color .2s; }
+.arch-year a:hover .arch-title { color: var(--accent-color); }
+.arch-year time { flex-shrink: 0; font-size: 1.3rem; color: var(--card-text-color-tertiary); }
+@media (max-width: 600px) {
+  .arch-year { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .arch-year h2 { position: static; color: var(--card-text-color-tertiary); }
+  .arch-year a { flex-direction: column; gap: 2px; }
+}
+</style>
+
+{{ $posts := where .Site.RegularPages "Section" "post" }}
+{{ $years := $posts.GroupByDate "2006" }}
+<div class="arch">
+    <h1>{{ .Title }}</h1>
+    <p class="arch-sum">{{ len $posts }} textos, {{ (index $years (sub (len $years) 1)).Key }}–{{ (index $years 0).Key }}</p>
+
+    {{ range $years }}
+        <section class="arch-year">
+            <h2>{{ .Key }}</h2>
+            <ul>
+                {{ range .Pages }}
+                    <li>
+                        <a href="{{ .RelPermalink }}">
+                            <span class="arch-title">{{ .Title }}</span>
+                            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "2 Jan" }}</time>
+                        </a>
+                    </li>
+                {{ end }}
+            </ul>
+        </section>
+    {{ end }}
+</div>
+{{ partialCached "footer/footer" . }}
+{{ end }}
