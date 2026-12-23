@@ -11,7 +11,7 @@
 [[social]]
     identifier = "instagram"
     name       = "Instagram"
-    url        = "https://www.instagram.com/TU_USUARIO/"
+    url        = "https://www.instagram.com/danielfmora/"
 
     [social.params]
         icon = "brand-instagram"
@@ -19,7 +19,7 @@
 [[social]]
     identifier = "letterboxd"
     name       = "Letterboxd"
-    url        = "https://letterboxd.com/TU_USUARIO/"
+    url        = "https://letterboxd.com/danielfmora/"
 
     [social.params]
         icon = "brand-letterboxd"
@@ -27,7 +27,7 @@
 [[social]]
     identifier = "lastfm"
     name       = "Last.fm"
-    url        = "https://www.last.fm/user/TU_USUARIO"
+    url        = "https://www.last.fm/user/just_daniel"
 
     [social.params]
         icon = "brand-lastdotfm"
@@ -35,7 +35,7 @@
 [[social]]
     identifier = "goodreads"
     name       = "Goodreads"
-    url        = "TU_DIRECCION_DE_GOODREADS"
+    url        = "https://www.goodreads.com/user/show/4932117-daniel-mora"
 
     [social.params]
         icon = "brand-goodreads"
