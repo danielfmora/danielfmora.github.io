@@ -1,28 +1,23 @@
 {
-    // See https://go.microsoft.com/fwlink/?LinkId=733558
-    // for the documentation about the tasks.json format
-    "version": "2.0.0",
-    "tasks": [
-        {
-            "label": "Serve Drafts",
-            "type": "shell",
-            "command": "hugo server -D",
-            "group": {
-                "kind": "test",
-                "isDefault": true
-            },
-            "isBackground": true,
-            "problemMatcher": []
-        },
-        {
-            "label": "Build",
-            "type": "shell",
-            "command": "hugo",
-            "group": {
-                "kind": "build",
-                "isDefault": true
-            },
-            "problemMatcher": []
-        }
-    ]
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Nueva entrada",
+      "type": "process",
+      "command": "python3",
+      "args": ["scripts/nueva.py", "${input:titulo}", "${input:tipo}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Publicar",
+      "type": "process",
+      "command": "sh",
+      "args": ["scripts/publicar.sh"],
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    { "id": "titulo", "type": "promptString", "description": "Título de la entrada" },
+    { "id": "tipo", "type": "pickString", "description": "Tipo", "options": ["texto", "haiku"], "default": "texto" }
+  ]
 }
