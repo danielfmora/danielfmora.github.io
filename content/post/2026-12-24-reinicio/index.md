@@ -6,7 +6,9 @@ image: "foto.jpg"
 ---
 
 Comencé el año chatgpteando una aplicación para poder escribir en el blog que tenía alojado en Livedoor.co.jp y lo termino escribiendo en VSCode para luego publicar con Hugo en una página de GitHub. ¿Por qué? Déjenme explicarles.
+
  ![](foto-2.jpg)
+ 
 En la [entrada](https://danielfmora.github.io/p/puertaviva-y-la-seduccion-de-ia/ "PuertaViva y la seducción de la IA") donde expliqué el desarrollo de PuertaViva, dije que mi razón para estar en Livedoor era la estupidez de tener un dominio .jp. De lo que no me había dado cuenta en ese momento era de la cantidad de anuncios que aparecían en el sitio y, aunque podía ocultarlos en mi propio navegador, debo reconocer que me molestaba saber que cualquier persona que entrase a leer alguna publicación, si es que entró alguna, iba a tener que lidiar con esa contaminación visual.
 
 Como sigo siendo estúpido, busqué la opción más ridícula para tener un blog en vez de decantarme por los viejos confiables, Blogger y WordPress, porque igual quería darme color y sentirme especial, aunque también estaba el genuino deseo de entender cómo funcionaba esta herramienta de GitHub.
