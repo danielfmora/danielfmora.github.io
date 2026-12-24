@@ -5,19 +5,66 @@
       "label": "Nueva entrada",
       "type": "process",
       "command": "python3",
-      "args": ["scripts/nueva.py", "${input:titulo}", "${input:tipo}"],
+      "args": [
+        "scripts/nueva.py",
+        "${input:titulo}",
+        "${input:tipo}"
+      ],
       "problemMatcher": []
     },
     {
       "label": "Publicar",
       "type": "process",
       "command": "sh",
-      "args": ["scripts/publicar.sh"],
+      "args": [
+        "scripts/publicar.sh"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Agregar imagen",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "scripts/imagen.py",
+        "${file}",
+        "${input:ruta}",
+        "${input:uso}"
+      ],
       "problemMatcher": []
     }
   ],
   "inputs": [
-    { "id": "titulo", "type": "promptString", "description": "Título de la entrada" },
-    { "id": "tipo", "type": "pickString", "description": "Tipo", "options": ["texto", "haiku"], "default": "texto" }
+    {
+      "id": "titulo",
+      "type": "promptString",
+      "description": "Título de la entrada"
+    },
+    {
+      "id": "tipo",
+      "type": "pickString",
+      "description": "Tipo",
+      "options": [
+        "texto",
+        "haiku"
+      ],
+      "default": "texto"
+    },
+    {
+      "id": "ruta",
+      "type": "promptString",
+      "description": "Ruta de la imagen",
+      "default": "~/Downloads/foto.jpeg"
+    },
+    {
+      "id": "uso",
+      "type": "pickString",
+      "description": "¿Dónde va?",
+      "options": [
+        "portada",
+        "texto"
+      ],
+      "default": "portada"
+    }
   ]
 }
